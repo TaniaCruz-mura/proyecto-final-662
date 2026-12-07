@@ -1,7 +1,7 @@
 BiblioApp
 Tania Cruz 
 
-App móvil en Flutter para gestionar una biblioteca (libros y categorías), conectada a una API REST propia hecha en Laravel con Sanctum.
+App móvil en Flutter para gestionar una biblioteca (libros y categorías), conectada a una API REST propia hecha en Laravel
 
 Tecnologías
 
