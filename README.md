@@ -17,7 +17,7 @@ Búsqueda y filtro por categoría
 
 Instalación y ejecución
 
-Clonar la API: [https://github.com/TU_USUARIO/biblio_api](https://github.com/TaniaCruz-mura/proyecto-final-662/edit/main/README.md)
+Clonar la API: (https://github.com/TaniaCruz-mura/proyecto-final-662/edit/main/README.md)
 
 Ejecutar composer install, copiar .env.example a .env y configurar la base de datos
 
